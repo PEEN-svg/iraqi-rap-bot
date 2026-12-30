@@ -1,0 +1,28 @@
+{
+  "name": "iraqi-rap-system-bot",
+  "version": "1.0.0",
+  "description": "بوت دسكورد سستم متكامل لمجتمع الراب العراقي (إشراف، تذاكر، لفل، سايفر، باتل، دروبات، ستوديوهات صوتية)",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node src/deploy-commands.js",
+    "test": "node --test tests/smoke.test.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "iraqi-rap",
+    "arabic",
+    "system-bot",
+    "discord.js"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7"
+  }
+}
